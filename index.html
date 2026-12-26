@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>نار وحطب | لفّة الغدا: شاورما بتوصلك</title>
+<meta name="description" content="ساندويش شاورما مشبع من نار وحطب في غزة، توصيل خلال 25 دقيقة. اطلب عبر واتساب. نسخة تدريبية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ember:#D9531E; --ember-deep:#B03F10; --coal:#2B2320; --cream:#FFF4E3;
+  --s1:.5rem; --s2:1rem; --s3:1.5rem; --s4:3rem;
+  --head:'Cairo',Tahoma,sans-serif; --body:'Tajawal',Tahoma,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--coal);font:400 1.125rem/1.7 var(--body);overflow-x:hidden}
+main{display:block;overflow:hidden}
+.wrap{width:min(100% - 2.5rem,62rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);line-height:1.3}
+h1{font-size:clamp(2.9rem,14.5vw,5.5rem);line-height:1.15;font-weight:900;margin-block-end:var(--s2)}
+h2{font-size:1.5rem;font-weight:900;margin-block-end:var(--s3)}
+h3{font-size:1.25rem}
+
+.slot{display:grid;place-items:center;text-align:center;border:2px dashed currentColor;padding:var(--s2)}
+.notice{background:var(--coal);color:var(--cream);text-align:center;font-size:.85rem;line-height:1.5;padding:calc(env(safe-area-inset-top,0px) + .35rem) var(--s2) .35rem}
+header{padding-block-start:var(--s1)}
+.logo{inline-size:max-content;font-size:.95rem;padding:.25rem var(--s2);border-radius:.5rem}
+
+.hero{padding-block:var(--s2) var(--s3)}
+.sub{font-size:1.25rem;margin-block:var(--s2) 0;max-width:28rem}
+.btn{display:block;text-align:center;background:var(--ember-deep);color:#fff;text-decoration:none;
+  font:700 1.25rem var(--head);padding:.9rem 1.5rem;border-radius:999px;border:2px solid var(--ember-deep)}
+.btn:hover{border-color:var(--coal)}
+.btn:focus-visible{outline:4px solid var(--coal);outline-offset:3px}
+
+/* شريط اللفة: ورقة لف مائلة */
+.band{background:var(--coal);color:var(--cream);margin:var(--s3) -2rem;transform:rotate(-3deg);
+  border-block:.7rem solid transparent;
+  border-image:repeating-linear-gradient(115deg,var(--ember) 0 12px,var(--cream) 12px 24px) 12;
+  display:flex;flex-wrap:wrap;justify-content:center;column-gap:var(--s2);padding-inline:2.5rem;
+  font:900 1.35rem/2 var(--head)}
+.band i{color:var(--ember);font-style:normal}
+
+.photo{aspect-ratio:4/5;border-radius:12rem 12rem 1rem 1rem;margin-block:var(--s4);
+  background:repeating-linear-gradient(45deg,transparent 0 18px,rgba(217,83,30,.1) 18px 36px)}
+.photo span{background:var(--cream);padding:var(--s2);border-radius:.5rem}
+
+section{padding-block:var(--s4)}
+.why{display:grid;gap:var(--s3)}
+.why div{border-inline-start:.5rem solid var(--ember);padding-inline-start:var(--s2)}
+
+.how{background:var(--coal);color:var(--cream)}
+ol{list-style:none;counter-reset:n;display:grid;gap:var(--s3)}
+li{counter-increment:n;display:flex;gap:var(--s2);align-items:center}
+li::before{content:counter(n);flex:none;inline-size:2.75rem;block-size:2.75rem;display:grid;place-items:center;
+  border-radius:50%;background:var(--ember-deep);color:#fff;font:900 1.3rem var(--head)}
+
+dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s1);
+  padding-block:var(--s2);border-block-end:2px dotted var(--coal)}
+dt{font-weight:700}
+
+.end{text-align:center}
+.end .btn{max-width:24rem;margin:0 auto var(--s4)}
+footer{background:var(--coal);color:var(--cream);text-align:center;
+  padding:var(--s3) 0 calc(env(safe-area-inset-bottom,0px) + var(--s3));font-size:1rem}
+footer .logo{margin:0 auto var(--s2)}
+footer .btn{max-width:18rem;margin:0 auto var(--s2)}
+footer .btn:focus-visible{outline-color:var(--cream)}
+
+@media (min-width:48rem){
+  .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:var(--s4);align-items:center}
+  .hero .btn{max-width:22rem}
+  .photo{margin-block:0}
+  .band{margin-block:var(--s4)}
+  .why,ol{grid-template-columns:1fr 1fr}
+  ol{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(16px)}
+  .reveal,.reveal.in{transition:opacity .5s,transform .5s}
+  .reveal.in{opacity:1;transform:none}
+  .btn{transition:transform .15s,border-color .15s}
+  .btn:active{transform:scale(.97)}
+}
+</style>
+</head>
+<body>
+<p class="notice">نسخة تدريبية تجريبية، لا تجمع بيانات ولا تمثل موقعاً تجارياً حياً.</p>
+<header class="wrap"><div class="logo slot">[الشعار: يزوّده العميل]</div></header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>لفّة الغدا من نار وحطب</h1>
+      <a class="btn" href="https://wa.me/[رقم العميل]" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+      <p class="sub">جعان بنص الدوام أو بين المحاضرات؟ ساندويش شاورما مشبع، بيوصلك خلال 25 دقيقة.</p>
+    </div>
+    <div class="photo slot" role="img" aria-label="مكان صورة ساندويش الشاورما"><span>[صورة العميل: إيد ماسكة ساندويش شاورما، لقطة قريبة]</span></div>
+  </div>
+
+  <div class="band" aria-hidden="true"><span>لفّة الغدا</span><i>◆</i><span>نار وحطب</span><i>◆</i><span>لفّة الغدا</span></div>
+
+  <section class="wrap">
+    <h2>غداك بلا لفّ ودوران</h2>
+    <div class="why">
+      <div><h3>ساندويش مشبع</h3><p>لفّة وحدة تسندك وتكمّل يومك.</p></div>
+      <div><h3>توصيل خلال 25 دقيقة</h3><p>خليك بشغلك أو بجامعتك، والغدا عليه الطريق.</p></div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="wrap">
+      <h2>كيف تطلب؟</h2>
+      <ol>
+        <li>افتح واتساب من زر الطلب.</li>
+        <li>ابعت طلبك ومكانك.</li>
+        <li>استلم لفّتك وصحتين.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>الأسعار والدوام</h2>
+    <dl>
+      <div><dt>قائمة الأسعار</dt><dd>[الأسعار]</dd></div>
+      <div><dt>ساعات الدوام</dt><dd>[ساعات الدوام]</dd></div>
+      <div><dt>مناطق التوصيل</dt><dd>[مناطق التوصيل]</dd></div>
+    </dl>
+  </section>
+
+  <div class="wrap end">
+    <h2>وقت الغدا؟ لفّتك بتستناك</h2>
+    <a class="btn" href="https://wa.me/[رقم العميل]" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo slot">[الشعار: يزوّده العميل]</div>
+    <a class="btn" href="https://wa.me/[رقم العميل]" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+    <p>واتساب: <bdi>[رقم الواتساب]</bdi></p>
+  </div>
+</footer>
+<script>
+if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.1 });
+  document.querySelectorAll('section, .end').forEach(el => {
+    if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('reveal'); io.observe(el); }
+  });
+}
+</script>
+</body>
+</html>
